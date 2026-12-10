@@ -1,0 +1,17 @@
+{
+  "escenario": "bosque",
+  "paso": 1,
+  "variables": {
+    "sequedad": 30,
+    "temperatura": 25,
+    "vegetacion": 80,
+    "viento": {
+      "x": 0,
+      "y": 0
+    },
+    "foco": {
+      "fila": 1,
+      "columna": 1
+    }
+  }
+}
