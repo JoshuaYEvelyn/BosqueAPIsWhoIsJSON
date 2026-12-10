@@ -1,0 +1,17 @@
+import {test,before,after} from 'node:test';
+import assert from 'node:assert/strict';
+import {crearServidor} from './local.mjs';
+import {variablesIniciales} from './modelo.mjs';
+let s,base;
+before(async()=>{s=crearServidor();await new Promise(r=>s.listen(0,'127.0.0.1',r));base=`http://127.0.0.1:${s.address().port}`;});
+after(async()=>{await new Promise(r=>s.close(r));});
+const p={escenario:'bosque',paso:1,variables:variablesIniciales};
+const post=(body)=>fetch(base+'/api/simular',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+test('health',async()=>{const r=await fetch(base+'/api/health');assert.equal(r.status,200);assert.equal((await r.json()).status,'ok');});
+test('escenario completo',async()=>{const r=await fetch(base+'/api/escenario');const j=await r.json();assert.equal(r.status,200);assert.equal(j.resultado.celdas.length,16);assert.equal(j.paso,0);});
+test('simular demo',async()=>{const r=await post(p);const j=await r.json();assert.equal(r.status,200);assert.equal(j.modo,'demo');assert.equal(j.paso,1);assert.equal(j.resultado.celdas[5].estado,'fuego');});
+test('recuperación demo',async()=>{const r=await post({...p,paso:3});assert.equal((await r.json()).resultado.celdas[5].recuperacion,40);});
+test('datos inválidos',async()=>{assert.equal((await post({...p,variables:{...p.variables,sequedad:101}})).status,400);});
+test('paso fuera de rango',async()=>{assert.equal((await post({...p,paso:5})).status,400);});
+test('ruta inexistente',async()=>{assert.equal((await fetch(base+'/no')).status,404);});
+test('método incorrecto',async()=>{assert.equal((await fetch(base+'/api/simular')).status,405);});
