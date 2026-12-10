@@ -1,29 +1,90 @@
-// Secuencia de prueba fija para verificar el contrato y el visor.
-// No calcula ni predice propagación real.
-export const filas = 4, columnas = 4;
-const estados = [
-  {},
-  {'1,1':['fuego',0]},
-  {'1,1':['quemada',0],'1,2':['fuego',0]},
-  {'1,1':['recuperando',40],'1,2':['quemada',0]},
-  {'1,1':['sana',100],'1,2':['recuperando',70]}
-];
-export const variablesIniciales = {sequedad:30,temperatura:25,vegetacion:80,viento:{x:0,y:0},foco:{fila:1,columna:1}};
-export function validar(p){
-  const v=p?.variables;
-  const rango=(n,a,b)=>typeof n==='number'&&Number.isFinite(n)&&n>=a&&n<=b;
-  return p?.escenario==='bosque' && Number.isInteger(p.paso) && p.paso>=0 && p.paso<estados.length &&
-  rango(v?.sequedad,0,100)&&rango(v?.temperatura,-10,50)&&rango(v?.vegetacion,0,100)&&
-  rango(v?.viento?.x,-1,1)&&rango(v?.viento?.y,-1,1)&&
-  Number.isInteger(v?.foco?.fila)&&rango(v.foco.fila,0,filas-1)&&Number.isInteger(v?.foco?.columna)&&rango(v.foco.columna,0,columnas-1);
+// Modelo de animación didáctico: no predice incendios reales.
+export const filas = 10;
+export const columnas = 10;
+export const ultimoPaso = 10;
+export const variablesIniciales = {
+  sequedad: 30,
+  temperatura: 25,
+  vegetacion: 80,
+  viento: { x: 0, y: 0 },
+  foco: { fila: 4, columna: 4 }
+};
+
+function enRango(numero, minimo, maximo) {
+  return typeof numero === 'number' && Number.isFinite(numero)
+    && numero >= minimo && numero <= maximo;
 }
-export function cuadro(paso, variables=variablesIniciales){
-  const celdas=[];
-  for(let fila=0;fila<filas;fila++) for(let columna=0;columna<columnas;columna++){
-    const [estado,recuperacion]=estados[paso][`${fila},${columna}`]??['sana',100];
-    celdas.push({fila,columna,estado,recuperacion});
+
+export function validar(peticion) {
+  if (!peticion || peticion.escenario !== 'bosque') return false;
+  if (!Number.isInteger(peticion.paso) || !enRango(peticion.paso, 0, ultimoPaso)) return false;
+  const v = peticion.variables;
+  if (!v || !v.viento || !v.foco) return false;
+  return enRango(v.sequedad, 0, 100)
+    && enRango(v.temperatura, -10, 50)
+    && enRango(v.vegetacion, 0, 100)
+    && enRango(v.viento.x, -1, 1) && enRango(v.viento.y, -1, 1)
+    && Number.isInteger(v.foco.fila) && enRango(v.foco.fila, 0, filas - 1)
+    && Number.isInteger(v.foco.columna) && enRango(v.foco.columna, 0, columnas - 1);
+}
+
+// Coreografía fija de la animación, relativa al marcador seleccionado.
+// No hay cálculo de propagación física ni de probabilidades de ignición.
+function inicioAnimacion(fila, columna, foco) {
+  const df = fila - foco.fila;
+  const dc = columna - foco.columna;
+  if (df === 0 && dc === 0) return 1;
+  if (df === 0 && dc === 1) return 2;
+  if (df === 1 && dc === 0) return 3;
+  if (df === 1 && dc === 1) return 4;
+  return null;
+}
+
+function crearCelda(fila, columna, paso, foco) {
+  let estado = 'sana';
+  let recuperacion = 100;
+  const inicio = inicioAnimacion(fila, columna, foco);
+
+  if (inicio !== null && paso >= inicio) {
+    const edad = paso - inicio;
+    if (edad === 0) {
+      estado = 'fuego';
+      recuperacion = 0;
+    } else if (edad === 1) {
+      estado = 'quemada';
+      recuperacion = 0;
+    } else {
+      recuperacion = Math.min(100, (edad - 1) * 20);
+      if (recuperacion < 100) estado = 'recuperando';
+    }
   }
-  return {estado:'ok',modo:'demo',escenario:'bosque',paso,filas,columnas,variables,
-    resultado:{riesgo:[10,30,40,15,5][paso],celdas},
-    visual:{intensidad:[0,40,60,20,0][paso],direccion:variables.viento}};
+  return { fila, columna, estado, recuperacion };
+}
+
+// Índice de interfaz arbitrario: no representa riesgo meteorológico real.
+// Los tres controles modifican sus respectivos indicadores de pantalla.
+function indiceVisual(variables) {
+  const temperatura = (variables.temperatura + 10) / 60 * 100;
+  const viento = Math.min(1, Math.hypot(variables.viento.x, variables.viento.y)) * 100;
+  return Math.round((variables.sequedad + temperatura + variables.vegetacion + viento) / 4);
+}
+
+export function cuadro(paso, variables = variablesIniciales) {
+  const celdas = [];
+  let activas = 0;
+  for (let fila = 0; fila < filas; fila++) {
+    for (let columna = 0; columna < columnas; columna++) {
+      const celda = crearCelda(fila, columna, paso, variables.foco);
+      celdas.push(celda);
+      if (celda.estado === 'fuego') activas++;
+    }
+  }
+  const riesgo = indiceVisual(variables);
+  // Intensidad es un efecto gráfico, no una medición física.
+  const intensidad = activas > 0 ? riesgo : 0;
+  return {
+    estado: 'ok', modo: 'demo', escenario: 'bosque', paso, filas, columnas, variables,
+    resultado: { riesgo, celdas },
+    visual: { intensidad, direccion: variables.viento }
+  };
 }
