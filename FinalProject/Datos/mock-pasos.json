@@ -1,0 +1,647 @@
+[
+  {
+    "estado": "ok",
+    "modo": "demo",
+    "escenario": "bosque",
+    "paso": 0,
+    "filas": 4,
+    "columnas": 4,
+    "variables": {
+      "sequedad": 30,
+      "temperatura": 25,
+      "vegetacion": 80,
+      "viento": {
+        "x": 0,
+        "y": 0
+      },
+      "foco": {
+        "fila": 1,
+        "columna": 1
+      }
+    },
+    "resultado": {
+      "riesgo": 10,
+      "celdas": [
+        {
+          "fila": 0,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        }
+      ]
+    },
+    "visual": {
+      "intensidad": 0,
+      "direccion": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  {
+    "estado": "ok",
+    "modo": "demo",
+    "escenario": "bosque",
+    "paso": 1,
+    "filas": 4,
+    "columnas": 4,
+    "variables": {
+      "sequedad": 30,
+      "temperatura": 25,
+      "vegetacion": 80,
+      "viento": {
+        "x": 0,
+        "y": 0
+      },
+      "foco": {
+        "fila": 1,
+        "columna": 1
+      }
+    },
+    "resultado": {
+      "riesgo": 30,
+      "celdas": [
+        {
+          "fila": 0,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 1,
+          "estado": "fuego",
+          "recuperacion": 0
+        },
+        {
+          "fila": 1,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        }
+      ]
+    },
+    "visual": {
+      "intensidad": 40,
+      "direccion": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  {
+    "estado": "ok",
+    "modo": "demo",
+    "escenario": "bosque",
+    "paso": 2,
+    "filas": 4,
+    "columnas": 4,
+    "variables": {
+      "sequedad": 30,
+      "temperatura": 25,
+      "vegetacion": 80,
+      "viento": {
+        "x": 0,
+        "y": 0
+      },
+      "foco": {
+        "fila": 1,
+        "columna": 1
+      }
+    },
+    "resultado": {
+      "riesgo": 40,
+      "celdas": [
+        {
+          "fila": 0,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 1,
+          "estado": "quemada",
+          "recuperacion": 0
+        },
+        {
+          "fila": 1,
+          "columna": 2,
+          "estado": "fuego",
+          "recuperacion": 0
+        },
+        {
+          "fila": 1,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        }
+      ]
+    },
+    "visual": {
+      "intensidad": 60,
+      "direccion": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  {
+    "estado": "ok",
+    "modo": "demo",
+    "escenario": "bosque",
+    "paso": 3,
+    "filas": 4,
+    "columnas": 4,
+    "variables": {
+      "sequedad": 30,
+      "temperatura": 25,
+      "vegetacion": 80,
+      "viento": {
+        "x": 0,
+        "y": 0
+      },
+      "foco": {
+        "fila": 1,
+        "columna": 1
+      }
+    },
+    "resultado": {
+      "riesgo": 15,
+      "celdas": [
+        {
+          "fila": 0,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 1,
+          "estado": "recuperando",
+          "recuperacion": 40
+        },
+        {
+          "fila": 1,
+          "columna": 2,
+          "estado": "quemada",
+          "recuperacion": 0
+        },
+        {
+          "fila": 1,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        }
+      ]
+    },
+    "visual": {
+      "intensidad": 20,
+      "direccion": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  {
+    "estado": "ok",
+    "modo": "demo",
+    "escenario": "bosque",
+    "paso": 4,
+    "filas": 4,
+    "columnas": 4,
+    "variables": {
+      "sequedad": 30,
+      "temperatura": 25,
+      "vegetacion": 80,
+      "viento": {
+        "x": 0,
+        "y": 0
+      },
+      "foco": {
+        "fila": 1,
+        "columna": 1
+      }
+    },
+    "resultado": {
+      "riesgo": 5,
+      "celdas": [
+        {
+          "fila": 0,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 2,
+          "estado": "recuperando",
+          "recuperacion": 70
+        },
+        {
+          "fila": 1,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        }
+      ]
+    },
+    "visual": {
+      "intensidad": 0,
+      "direccion": {
+        "x": 0,
+        "y": 0
+      }
+    }
+  }
+]
