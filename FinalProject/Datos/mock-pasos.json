@@ -658,8 +658,8 @@
         {
           "fila": 0,
           "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 0,
@@ -676,8 +676,8 @@
         {
           "fila": 0,
           "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 0,
@@ -724,8 +724,8 @@
         {
           "fila": 1,
           "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 1,
@@ -772,8 +772,8 @@
         {
           "fila": 1,
           "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 2,
@@ -838,8 +838,8 @@
         {
           "fila": 3,
           "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 3,
@@ -886,8 +886,8 @@
         {
           "fila": 3,
           "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 3,
@@ -922,23 +922,23 @@
         {
           "fila": 4,
           "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 6,
           "estado": "fuego",
           "recuperacion": 0
         },
         {
           "fila": 4,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
           "columna": 7,
           "estado": "sana",
           "recuperacion": 100
@@ -1000,8 +1000,8 @@
         {
           "fila": 5,
           "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 5,
@@ -1048,8 +1048,8 @@
         {
           "fila": 6,
           "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 6,
@@ -1096,8 +1096,8 @@
         {
           "fila": 7,
           "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 7,
@@ -1162,8 +1162,8 @@
         {
           "fila": 8,
           "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 8,
@@ -1210,8 +1210,8 @@
         {
           "fila": 9,
           "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 9,
@@ -1258,7 +1258,7 @@
       ]
     },
     "visual": {
-      "intensidad": 42,
+      "intensidad": 50,
       "direccion": {
         "x": 0,
         "y": 0
@@ -1291,287 +1291,287 @@
         {
           "fila": 0,
           "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 4,
-          "estado": "quemada",
+          "estado": "fuego",
           "recuperacion": 0
         },
         {
+          "fila": 0,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 3,
+          "estado": "fuego",
+          "recuperacion": 0
+        },
+        {
+          "fila": 0,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 1,
+          "estado": "fuego",
+          "recuperacion": 0
+        },
+        {
+          "fila": 1,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 9,
+          "estado": "fuego",
+          "recuperacion": 0
+        },
+        {
+          "fila": 2,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 0,
+          "estado": "fuego",
+          "recuperacion": 0
+        },
+        {
+          "fila": 3,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 8,
+          "estado": "fuego",
+          "recuperacion": 0
+        },
+        {
+          "fila": 3,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
           "fila": 4,
           "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 6,
           "estado": "fuego",
           "recuperacion": 0
         },
         {
           "fila": 4,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
           "columna": 7,
           "estado": "sana",
           "recuperacion": 100
@@ -1633,8 +1633,8 @@
         {
           "fila": 5,
           "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 5,
@@ -1681,8 +1681,8 @@
         {
           "fila": 6,
           "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 6,
@@ -1729,8 +1729,8 @@
         {
           "fila": 7,
           "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 7,
@@ -1795,8 +1795,8 @@
         {
           "fila": 8,
           "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 8,
@@ -1843,8 +1843,8 @@
         {
           "fila": 9,
           "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 9,
@@ -1891,7 +1891,7 @@
       ]
     },
     "visual": {
-      "intensidad": 42,
+      "intensidad": 50,
       "direccion": {
         "x": 0,
         "y": 0
@@ -1924,8 +1924,8 @@
         {
           "fila": 0,
           "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 0,
@@ -1942,8 +1942,8 @@
         {
           "fila": 0,
           "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 0,
@@ -1990,8 +1990,8 @@
         {
           "fila": 1,
           "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 1,
@@ -2038,8 +2038,8 @@
         {
           "fila": 1,
           "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 2,
@@ -2104,8 +2104,8 @@
         {
           "fila": 3,
           "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 3,
@@ -2152,8 +2152,8 @@
         {
           "fila": 3,
           "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 3,
@@ -2188,23 +2188,23 @@
         {
           "fila": 4,
           "columna": 4,
-          "estado": "recuperando",
-          "recuperacion": 20
+          "estado": "sana",
+          "recuperacion": 100
         },
         {
           "fila": 4,
           "columna": 5,
-          "estado": "quemada",
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 6,
+          "estado": "fuego",
           "recuperacion": 0
         },
         {
           "fila": 4,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
           "columna": 7,
           "estado": "sana",
           "recuperacion": 100
@@ -2248,29 +2248,29 @@
         {
           "fila": 5,
           "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 7,
           "estado": "fuego",
           "recuperacion": 0
         },
         {
           "fila": 5,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
           "columna": 8,
           "estado": "sana",
           "recuperacion": 100
@@ -2314,8 +2314,8 @@
         {
           "fila": 6,
           "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 6,
@@ -2362,8 +2362,8 @@
         {
           "fila": 7,
           "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 7,
@@ -2428,8 +2428,8 @@
         {
           "fila": 8,
           "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 8,
@@ -2476,8 +2476,8 @@
         {
           "fila": 9,
           "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "fuego",
+          "recuperacion": 0
         },
         {
           "fila": 9,
@@ -2524,7 +2524,7 @@
       ]
     },
     "visual": {
-      "intensidad": 42,
+      "intensidad": 50,
       "direccion": {
         "x": 0,
         "y": 0
@@ -2557,8 +2557,8 @@
         {
           "fila": 0,
           "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "quemada",
+          "recuperacion": 0
         },
         {
           "fila": 0,
@@ -2575,8 +2575,8 @@
         {
           "fila": 0,
           "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "quemada",
+          "recuperacion": 0
         },
         {
           "fila": 0,
@@ -2623,8 +2623,8 @@
         {
           "fila": 1,
           "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "quemada",
+          "recuperacion": 0
         },
         {
           "fila": 1,
@@ -2671,8 +2671,8 @@
         {
           "fila": 1,
           "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "quemada",
+          "recuperacion": 0
         },
         {
           "fila": 2,
@@ -2737,8 +2737,8 @@
         {
           "fila": 3,
           "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "quemada",
+          "recuperacion": 0
         },
         {
           "fila": 3,
@@ -2785,8 +2785,8 @@
         {
           "fila": 3,
           "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "quemada",
+          "recuperacion": 0
         },
         {
           "fila": 3,
@@ -2821,20 +2821,20 @@
         {
           "fila": 4,
           "columna": 4,
-          "estado": "recuperando",
-          "recuperacion": 40
+          "estado": "sana",
+          "recuperacion": 100
         },
         {
           "fila": 4,
           "columna": 5,
-          "estado": "recuperando",
-          "recuperacion": 20
+          "estado": "sana",
+          "recuperacion": 100
         },
         {
           "fila": 4,
           "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "quemada",
+          "recuperacion": 0
         },
         {
           "fila": 4,
@@ -2881,76 +2881,76 @@
         {
           "fila": 5,
           "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 7,
           "estado": "quemada",
           "recuperacion": 0
         },
         {
           "fila": 5,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
           "columna": 5,
-          "estado": "fuego",
+          "estado": "quemada",
           "recuperacion": 0
         },
         {
-          "fila": 5,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
           "fila": 6,
           "columna": 6,
           "estado": "sana",
@@ -2995,8 +2995,8 @@
         {
           "fila": 7,
           "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "quemada",
+          "recuperacion": 0
         },
         {
           "fila": 7,
@@ -3061,8 +3061,8 @@
         {
           "fila": 8,
           "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "quemada",
+          "recuperacion": 0
         },
         {
           "fila": 8,
@@ -3109,8 +3109,8 @@
         {
           "fila": 9,
           "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "quemada",
+          "recuperacion": 0
         },
         {
           "fila": 9,
@@ -3157,7 +3157,7 @@
       ]
     },
     "visual": {
-      "intensidad": 42,
+      "intensidad": 0,
       "direccion": {
         "x": 0,
         "y": 0
@@ -3190,284 +3190,284 @@
         {
           "fila": 0,
           "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 4,
           "estado": "recuperando",
-          "recuperacion": 60
+          "recuperacion": 20
+        },
+        {
+          "fila": 0,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 3,
+          "estado": "recuperando",
+          "recuperacion": 20
+        },
+        {
+          "fila": 0,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 1,
+          "estado": "recuperando",
+          "recuperacion": 20
+        },
+        {
+          "fila": 1,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 9,
+          "estado": "recuperando",
+          "recuperacion": 20
+        },
+        {
+          "fila": 2,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 0,
+          "estado": "recuperando",
+          "recuperacion": 20
+        },
+        {
+          "fila": 3,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 8,
+          "estado": "recuperando",
+          "recuperacion": 20
+        },
+        {
+          "fila": 3,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
         },
         {
           "fila": 4,
           "columna": 5,
-          "estado": "recuperando",
-          "recuperacion": 40
+          "estado": "sana",
+          "recuperacion": 100
         },
         {
           "fila": 4,
           "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 20
         },
         {
           "fila": 4,
@@ -3514,29 +3514,29 @@
         {
           "fila": 5,
           "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 7,
           "estado": "recuperando",
           "recuperacion": 20
         },
         {
           "fila": 5,
-          "columna": 5,
-          "estado": "quemada",
-          "recuperacion": 0
-        },
-        {
-          "fila": 5,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
           "columna": 8,
           "estado": "sana",
           "recuperacion": 100
@@ -3580,8 +3580,8 @@
         {
           "fila": 6,
           "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 20
         },
         {
           "fila": 6,
@@ -3628,8 +3628,8 @@
         {
           "fila": 7,
           "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 20
         },
         {
           "fila": 7,
@@ -3694,8 +3694,8 @@
         {
           "fila": 8,
           "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 20
         },
         {
           "fila": 8,
@@ -3742,8 +3742,8 @@
         {
           "fila": 9,
           "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 20
         },
         {
           "fila": 9,
@@ -3823,284 +3823,284 @@
         {
           "fila": 0,
           "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 4,
           "estado": "recuperando",
-          "recuperacion": 80
+          "recuperacion": 40
+        },
+        {
+          "fila": 0,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 3,
+          "estado": "recuperando",
+          "recuperacion": 40
+        },
+        {
+          "fila": 0,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 1,
+          "estado": "recuperando",
+          "recuperacion": 40
+        },
+        {
+          "fila": 1,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 9,
+          "estado": "recuperando",
+          "recuperacion": 40
+        },
+        {
+          "fila": 2,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 0,
+          "estado": "recuperando",
+          "recuperacion": 40
+        },
+        {
+          "fila": 3,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 8,
+          "estado": "recuperando",
+          "recuperacion": 40
+        },
+        {
+          "fila": 3,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
         },
         {
           "fila": 4,
           "columna": 5,
-          "estado": "recuperando",
-          "recuperacion": 60
+          "estado": "sana",
+          "recuperacion": 100
         },
         {
           "fila": 4,
           "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 40
         },
         {
           "fila": 4,
@@ -4147,74 +4147,74 @@
         {
           "fila": 5,
           "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 7,
           "estado": "recuperando",
           "recuperacion": 40
         },
         {
           "fila": 5,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
           "columna": 5,
           "estado": "recuperando",
-          "recuperacion": 20
-        },
-        {
-          "fila": 5,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
+          "recuperacion": 40
         },
         {
           "fila": 6,
@@ -4261,8 +4261,8 @@
         {
           "fila": 7,
           "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 40
         },
         {
           "fila": 7,
@@ -4327,8 +4327,8 @@
         {
           "fila": 8,
           "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 40
         },
         {
           "fila": 8,
@@ -4375,8 +4375,8 @@
         {
           "fila": 9,
           "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 40
         },
         {
           "fila": 9,
@@ -4456,284 +4456,284 @@
         {
           "fila": 0,
           "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 0,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 1,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 2,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 3,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 4,
-          "columna": 5,
           "estado": "recuperando",
-          "recuperacion": 80
+          "recuperacion": 60
+        },
+        {
+          "fila": 0,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 3,
+          "estado": "recuperando",
+          "recuperacion": 60
+        },
+        {
+          "fila": 0,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 0,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 1,
+          "estado": "recuperando",
+          "recuperacion": 60
+        },
+        {
+          "fila": 1,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 1,
+          "columna": 9,
+          "estado": "recuperando",
+          "recuperacion": 60
+        },
+        {
+          "fila": 2,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 2,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 0,
+          "estado": "recuperando",
+          "recuperacion": 60
+        },
+        {
+          "fila": 3,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 7,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 3,
+          "columna": 8,
+          "estado": "recuperando",
+          "recuperacion": 60
+        },
+        {
+          "fila": 3,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 4,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
         },
         {
           "fila": 4,
           "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 60
         },
         {
           "fila": 4,
@@ -4780,74 +4780,74 @@
         {
           "fila": 5,
           "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 7,
           "estado": "recuperando",
           "recuperacion": 60
         },
         {
           "fila": 5,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
           "columna": 5,
           "estado": "recuperando",
-          "recuperacion": 40
-        },
-        {
-          "fila": 5,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
+          "recuperacion": 60
         },
         {
           "fila": 6,
@@ -4894,8 +4894,8 @@
         {
           "fila": 7,
           "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 60
         },
         {
           "fila": 7,
@@ -4960,8 +4960,8 @@
         {
           "fila": 8,
           "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 60
         },
         {
           "fila": 8,
@@ -5008,8 +5008,8 @@
         {
           "fila": 9,
           "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 60
         },
         {
           "fila": 9,
@@ -5089,8 +5089,8 @@
         {
           "fila": 0,
           "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 80
         },
         {
           "fila": 0,
@@ -5107,8 +5107,8 @@
         {
           "fila": 0,
           "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 80
         },
         {
           "fila": 0,
@@ -5155,8 +5155,8 @@
         {
           "fila": 1,
           "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 80
         },
         {
           "fila": 1,
@@ -5203,8 +5203,8 @@
         {
           "fila": 1,
           "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 80
         },
         {
           "fila": 2,
@@ -5269,8 +5269,8 @@
         {
           "fila": 3,
           "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 80
         },
         {
           "fila": 3,
@@ -5317,8 +5317,8 @@
         {
           "fila": 3,
           "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 80
         },
         {
           "fila": 3,
@@ -5365,8 +5365,8 @@
         {
           "fila": 4,
           "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 80
         },
         {
           "fila": 4,
@@ -5413,74 +5413,74 @@
         {
           "fila": 5,
           "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 5,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 6,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 7,
           "estado": "recuperando",
           "recuperacion": 80
         },
         {
           "fila": 5,
+          "columna": 8,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 5,
+          "columna": 9,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 0,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 1,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 2,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 3,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
+          "columna": 4,
+          "estado": "sana",
+          "recuperacion": 100
+        },
+        {
+          "fila": 6,
           "columna": 5,
           "estado": "recuperando",
-          "recuperacion": 60
-        },
-        {
-          "fila": 5,
-          "columna": 6,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 7,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 8,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 5,
-          "columna": 9,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 0,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 1,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
-        },
-        {
-          "fila": 6,
-          "columna": 5,
-          "estado": "sana",
-          "recuperacion": 100
+          "recuperacion": 80
         },
         {
           "fila": 6,
@@ -5527,8 +5527,8 @@
         {
           "fila": 7,
           "columna": 3,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 80
         },
         {
           "fila": 7,
@@ -5593,8 +5593,8 @@
         {
           "fila": 8,
           "columna": 4,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 80
         },
         {
           "fila": 8,
@@ -5641,8 +5641,8 @@
         {
           "fila": 9,
           "columna": 2,
-          "estado": "sana",
-          "recuperacion": 100
+          "estado": "recuperando",
+          "recuperacion": 80
         },
         {
           "fila": 9,
@@ -6052,8 +6052,8 @@
         {
           "fila": 5,
           "columna": 5,
-          "estado": "recuperando",
-          "recuperacion": 80
+          "estado": "sana",
+          "recuperacion": 100
         },
         {
           "fila": 5,

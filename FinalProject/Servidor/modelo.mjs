@@ -18,6 +18,8 @@ function enRango(numero, minimo, maximo) {
 export function validar(peticion) {
   if (!peticion || peticion.escenario !== 'bosque') return false;
   if (!Number.isInteger(peticion.paso) || !enRango(peticion.paso, 0, ultimoPaso)) return false;
+  const cantidad = peticion.cantidadMuestras;
+  if (cantidad != null && (!Number.isInteger(cantidad) || !enRango(cantidad, 1, 20))) return false;
   const v = peticion.variables;
   if (!v || !v.viento || !v.foco) return false;
   return enRango(v.sequedad, 0, 100)
@@ -69,19 +71,31 @@ function indiceVisual(variables) {
   return Math.round((variables.sequedad + temperatura + variables.vegetacion + viento) / 4);
 }
 
-export function cuadro(paso, variables = variablesIniciales) {
+// Muestras gráficas simultáneas: selección fija independiente del ambiente.
+function celdaMuestra(fila, columna, paso, cantidad) {
+  const muestra = ((fila * columnas + columna) * 37) % 100 < cantidad;
+  let estado = 'sana', recuperacion = 100;
+  if (muestra && paso >= 1 && paso <= 3) { estado = 'fuego'; recuperacion = 0; }
+  else if (muestra && paso === 4) { estado = 'quemada'; recuperacion = 0; }
+  else if (muestra && paso >= 5 && paso <= 8) { estado = 'recuperando'; recuperacion = (paso - 4) * 20; }
+  return { fila, columna, estado, recuperacion };
+}
+
+export function cuadro(paso, variables = variablesIniciales, cantidadMuestras = null) {
   const celdas = [];
   let activas = 0;
   for (let fila = 0; fila < filas; fila++) {
     for (let columna = 0; columna < columnas; columna++) {
-      const celda = crearCelda(fila, columna, paso, variables.foco);
+      const celda = cantidadMuestras == null
+        ? crearCelda(fila, columna, paso, variables.foco)
+        : celdaMuestra(fila, columna, paso, cantidadMuestras);
       celdas.push(celda);
       if (celda.estado === 'fuego') activas++;
     }
   }
   const riesgo = indiceVisual(variables);
   // Intensidad es un efecto gráfico, no una medición física.
-  const intensidad = activas > 0 ? riesgo : 0;
+  const intensidad = activas > 0 ? (cantidadMuestras == null ? riesgo : 50) : 0;
   return {
     estado: 'ok', modo: 'demo', escenario: 'bosque', paso, filas, columnas, variables,
     resultado: { riesgo, celdas },

@@ -8,7 +8,7 @@ public record Viento(float X, float Y);
 public record Foco(int Fila, int Columna);
 public record Variables(float Sequedad, float Temperatura, float Vegetacion,
     Viento Viento, Foco Foco);
-public record Peticion(string Escenario, int Paso, Variables Variables);
+public record Peticion(string Escenario, int Paso, Variables Variables, int? CantidadMuestras = null);
 public record Celda(int Fila, int Columna, string Estado, float Recuperacion);
 public record Resultado(float Riesgo, Celda[] Celdas);
 public record Visual(float Intensidad, Viento Direccion);

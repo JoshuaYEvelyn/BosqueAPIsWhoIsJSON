@@ -24,8 +24,8 @@
       {
         "fila": 0,
         "columna": 0,
-        "estado": "sana",
-        "recuperacion": 100
+        "estado": "fuego",
+        "recuperacion": 0
       },
       {
         "fila": 0,
@@ -42,8 +42,8 @@
       {
         "fila": 0,
         "columna": 3,
-        "estado": "sana",
-        "recuperacion": 100
+        "estado": "fuego",
+        "recuperacion": 0
       },
       {
         "fila": 0,
@@ -90,8 +90,8 @@
       {
         "fila": 1,
         "columna": 1,
-        "estado": "sana",
-        "recuperacion": 100
+        "estado": "fuego",
+        "recuperacion": 0
       },
       {
         "fila": 1,
@@ -138,8 +138,8 @@
       {
         "fila": 1,
         "columna": 9,
-        "estado": "sana",
-        "recuperacion": 100
+        "estado": "fuego",
+        "recuperacion": 0
       },
       {
         "fila": 2,
@@ -204,8 +204,8 @@
       {
         "fila": 3,
         "columna": 0,
-        "estado": "sana",
-        "recuperacion": 100
+        "estado": "fuego",
+        "recuperacion": 0
       },
       {
         "fila": 3,
@@ -252,8 +252,8 @@
       {
         "fila": 3,
         "columna": 8,
-        "estado": "sana",
-        "recuperacion": 100
+        "estado": "fuego",
+        "recuperacion": 0
       },
       {
         "fila": 3,
@@ -288,23 +288,23 @@
       {
         "fila": 4,
         "columna": 4,
+        "estado": "sana",
+        "recuperacion": 100
+      },
+      {
+        "fila": 4,
+        "columna": 5,
+        "estado": "sana",
+        "recuperacion": 100
+      },
+      {
+        "fila": 4,
+        "columna": 6,
         "estado": "fuego",
         "recuperacion": 0
       },
       {
         "fila": 4,
-        "columna": 5,
-        "estado": "sana",
-        "recuperacion": 100
-      },
-      {
-        "fila": 4,
-        "columna": 6,
-        "estado": "sana",
-        "recuperacion": 100
-      },
-      {
-        "fila": 4,
         "columna": 7,
         "estado": "sana",
         "recuperacion": 100
@@ -366,8 +366,8 @@
       {
         "fila": 5,
         "columna": 7,
-        "estado": "sana",
-        "recuperacion": 100
+        "estado": "fuego",
+        "recuperacion": 0
       },
       {
         "fila": 5,
@@ -414,8 +414,8 @@
       {
         "fila": 6,
         "columna": 5,
-        "estado": "sana",
-        "recuperacion": 100
+        "estado": "fuego",
+        "recuperacion": 0
       },
       {
         "fila": 6,
@@ -462,8 +462,8 @@
       {
         "fila": 7,
         "columna": 3,
-        "estado": "sana",
-        "recuperacion": 100
+        "estado": "fuego",
+        "recuperacion": 0
       },
       {
         "fila": 7,
@@ -528,8 +528,8 @@
       {
         "fila": 8,
         "columna": 4,
-        "estado": "sana",
-        "recuperacion": 100
+        "estado": "fuego",
+        "recuperacion": 0
       },
       {
         "fila": 8,
@@ -576,8 +576,8 @@
       {
         "fila": 9,
         "columna": 2,
-        "estado": "sana",
-        "recuperacion": 100
+        "estado": "fuego",
+        "recuperacion": 0
       },
       {
         "fila": 9,
@@ -624,7 +624,7 @@
     ]
   },
   "visual": {
-    "intensidad": 42,
+    "intensidad": 50,
     "direccion": {
       "x": 0,
       "y": 0

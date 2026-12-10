@@ -8,6 +8,7 @@
   <ItemGroup>
     <Compile Include="../Comun/BosqueApi.cs" Link="BosqueApi.cs" />
     <None Include="../Datos/mock-pasos.json" Link="mock-pasos.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="assets/fonts/**/*" CopyToOutputDirectory="PreserveNewest" />
     <PackageReference Include="Raylib-cs" Version="8.0.0" />
   </ItemGroup>
 </Project>

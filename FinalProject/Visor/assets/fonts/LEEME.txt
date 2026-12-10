@@ -1,0 +1,6 @@
+Poppins (Google Fonts, SIL Open Font License).
+Descarga Poppins-Regular.ttf y Poppins-SemiBold.ttf desde:
+https://github.com/google/fonts/tree/main/ofl/poppins
+Guarda también OFL.txt si vas a redistribuir las fuentes.
+El visor usa Segoe UI de Windows como respaldo si Poppins no está disponible.
+No se incluyen archivos de fuente en esta actualización.

@@ -52,3 +52,28 @@ test('foco inválido', async () => { assert.equal((await post({...peticion,varia
 test('paso fuera de rango', async () => { assert.equal((await post({...peticion,paso:ultimoPaso+1})).status,400); });
 test('ruta inexistente', async () => { assert.equal((await fetch(base+'/no')).status,404); });
 test('método incorrecto', async () => { assert.equal((await fetch(base+'/api/simular')).status,405); });
+
+
+test('cantidad de muestras configurable', async () => {
+  for (const cantidadMuestras of [1, 5, 12, 20]) {
+    const j = await obtener({...peticion, cantidadMuestras});
+    assert.equal(j.resultado.celdas.filter(c => c.estado === 'fuego').length, cantidadMuestras);
+  }
+});
+test('muestras independientes del ambiente', async () => {
+  const p = {...peticion, cantidadMuestras: 12};
+  const a = await obtener(p);
+  const b = await obtener({...p, variables:{...variablesIniciales,sequedad:100,temperatura:50,vegetacion:0,viento:{x:1,y:1}}});
+  assert.deepEqual(a.resultado.celdas,b.resultado.celdas);
+  assert.deepEqual(b.visual.direccion,{x:1,y:1});
+});
+test('recuperacion de las muestras', async () => {
+  for (const [paso, estado, rec] of [[1,'fuego',0],[3,'fuego',0],[4,'quemada',0],[5,'recuperando',20],[8,'recuperando',80],[9,'sana',100],[10,'sana',100]]) {
+    const j = await obtener({...peticion,paso,cantidadMuestras:12});
+    const muestras = j.resultado.celdas.filter(c => ((c.fila*10+c.columna)*37)%100 < 12);
+    assert.ok(muestras.every(c => c.estado===estado && c.recuperacion===rec));
+  }
+});
+test('cantidad de muestras invalida', async () => {
+  for (const cantidadMuestras of [0,21,1.5,'5']) assert.equal((await post({...peticion,cantidadMuestras})).status,400);
+});
